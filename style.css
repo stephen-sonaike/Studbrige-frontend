@@ -1,0 +1,226 @@
+/*The order of simplicity with css*/
+/* # id 10 points*/
+/* . classnote 5points*/
+/*element 1 point*/
+
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+/*class header*/
+.header {
+    width: 100%;
+    height: 100px;
+    background-color: #ffff;
+    border-radius: 8px;
+    box-shadow: 2px 3px  #f3efef;
+
+}
+/*display flex 2-dimension
+/* flex-row --> left - right */
+/*block to bottom -means the display is block
+flex is for left to right
+use gap - to separate flex
+use shadow for your nav*/
+.nav-h{
+    display: flex;
+    justify-content: space-between;  
+    margin-bottom: auto;
+    
+}
+.header-logo {
+width: 100px;
+height: 100px;
+padding: 0.4%;
+
+}
+.nav-link {
+    /*width: 660px;*/
+    display: flex;
+    gap: 10%;
+    padding-right: 3%;
+    padding-top: 3%;
+   /* position: absolute;
+    align-items: flex-end;*/  
+    
+}
+
+.nav-link li {
+ list-style: none;
+ font-size: 1rem;
+}
+.nav-link li a {
+    text-decoration: none;
+    color: black;
+   }
+.menu {
+    width: 5%;
+    height: 5%;
+    object-fit: cover;
+    display: none;
+}
+.title {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    gap: 10px;
+       
+}
+.me {
+    color: orangered;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding-left: 30%;
+}
+
+.title h3 {
+    font-size: 15px;
+    padding-left: 38%;
+
+}
+.title p {
+    font-size: 15px;
+    padding-bottom: 3%;
+    padding-left: 5%;
+}
+.title ul {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 20px;
+
+}
+.front {
+    width: 800px;
+}
+/*.title .A li {
+    flex-direction: ;
+}*/
+.back {
+    width: 600px;
+    margin-bottom: 10%;
+}
+.footer {
+   /* padding: 1px 0px;*/
+    display: flex;
+    background-color: #ffff;
+    width: 100%;
+    margin-top: 8%;
+    box-shadow: 0px 0px 2px 4px #f3efef;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+}
+.flogo {
+    width: 100px;
+    height: 100px;
+    
+}
+
+.fref {
+    width: 30px;
+    height: 30px;
+    
+}
+.lref {
+    width: 30px;
+    height: 30px;
+}
+
+@media (max-width: 480px) {
+    .header {
+      width: 100%;
+      height: 60%;
+      
+    }
+    .nav-link {
+        flex-direction: column;
+        position: absolute;
+        height: 170px;
+        border-radius: 4%;
+        gap: 17%;
+        z-index: 10;
+        background-color: lightblue;
+        color: black;
+        opacity: 0.6;
+        right: -100%;
+        margin-left: 50%;
+        margin-top: 8.5%;
+        transition: right 0.5s ease-in-out;
+    }
+    .nav-link.active {
+        right: 0%;
+    }
+    .menu {
+        display: flex;
+        padding: 2%;
+        width: 12%;
+    }
+  
+    .header-logo {
+        width: 12%;
+        height: 12%;
+    }
+    .me {
+       padding-left: 20%;
+       font-size: medium;
+       margin-top: 3%;
+    }
+    .storya{
+        padding: 3%;
+    }
+    .storyb{
+        padding: 3%;
+    }
+    .title h3 {
+        font-size: 37%;
+        padding-left: 26%;
+    }
+    .title p {
+        font-size: 45%;
+        padding-bottom: 3%;
+        padding-left: 5%;
+    }
+    .front {
+        width: 38%;
+    }
+    .back {
+        width: 38%;
+    }
+    .storya li {
+        font-size: x-small;
+    }
+    .storyb li {
+        font-size: x-small;
+    }
+    .about-frtend {
+        font-size: small;
+        padding-left: 30%;
+    }
+    .experience1 {
+        font-size: x-small;
+        padding: 5%;
+
+    }
+    .footer {
+        position:relative;
+        flex-direction: row;
+    }
+    .flogo{
+        width: 12%;
+        height: 12%;
+        
+    }
+    /*.lref{
+        padding-left: 60%;
+    }
+    .fref{
+        padding-left: 60%;
+    }*/
+
+  }
+  
